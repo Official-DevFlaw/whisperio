@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: tg-whisper-bot
+    env: docker
+    plan: free
+    envVars:
+      - key: TG_TOKEN
+        sync: false
+      - key: CF_API_TOKEN
+        sync: false
+      - key: CF_ACCOUNT_ID
+        sync: false

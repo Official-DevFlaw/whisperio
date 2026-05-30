@@ -1,0 +1,9 @@
+README.md
+deployer.py
+pyproject.toml
+whisperio.egg-info/PKG-INFO
+whisperio.egg-info/SOURCES.txt
+whisperio.egg-info/dependency_links.txt
+whisperio.egg-info/entry_points.txt
+whisperio.egg-info/requires.txt
+whisperio.egg-info/top_level.txt

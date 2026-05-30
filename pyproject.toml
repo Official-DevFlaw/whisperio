@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whisperio"
+version = "0.1.1"
+description = "TUI Deployer for Whisperio — Telegram Voice-to-Text bot powered by Cloudflare AI"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "textual>=0.47.0",
+    "requests>=2.25.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Official-DevFlaw/whisperio"
+
+[project.scripts]
+whisperio = "deployer:main"
+
+[tool.setuptools]
+py-modules = ["deployer"]
